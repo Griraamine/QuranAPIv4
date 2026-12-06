@@ -189,11 +189,11 @@
     "sudais|35",
     "sudais|10",
     "sudais|39",
-    "sudais|72"
+    "sudais|72",
+    "sudais|23"
   ],
   "skipped_reciter_surahs": {},
   "surah_queue": [
-    23,
     3,
     60,
     94,
@@ -258,7 +258,6 @@
     104
   ],
   "background_queue": [
-    "muhammed-ocal-e5JaGRdwjoA-unsplash.jpg",
     "2181713.jpg",
     "siddhay-d-QnrlYBZ71TA-unsplash.jpg"
   ],
@@ -278,58 +277,13 @@
     "minshawi": "PLGR6DlKSv1rE",
     "rifai": "PLe-r7Q5Q1EWw"
   },
-  "pending_post_upload": {
-    "surah_id": 23,
-    "background_id": "muhammed-ocal-e5JaGRdwjoA-unsplash.jpg",
-    "video_id": "-NLPlis7z7k",
-    "pair_key": "sudais|23",
-    "thumbnail_path": "/home/runner/work/QuranAPIv4/QuranAPIv4/renders/automation/thumbnail.jpg",
-    "reciter_key": "3:murattal",
-    "metadata": {
-      "title": "Surah Al-Mu'minun | as-Sudais | Arabic & English Subtitles | سورة المؤمنون عبد الرحمن السديس",
-      "description": "سورة المؤمنون بصوت القارئ عبد الرحمن السديس\nالآيات 1–118\n\nSurah Al-Mu'minun, recited by Abdur-Rahman as-Sudais\nAyahs 1–118\n\nاستمع إلى تلاوة القرآن الكريم مع النص العربي المتزامن، معاني الكلمات باللغة الإنجليزية، وترجمة معاني القرآن باللغة الإنجليزية.\n\nListen to the Quran with synchronized Arabic text, word-by-word English meanings, and the Saheeh International translation of the meanings.\n\npeaceful Quran recitation with Arabic and English subtitles for reflection, focus, and calm listening.\nbeautiful Quran recitation / quran tilawat relaxing for daily listening, study, and sleep.\n\nاللهم اجعل القرآن ربيع قلوبنا ونور صدورنا وذهاب همومنا.\n\nالقارئ | Reciter: عبد الرحمن السديس | Abdur-Rahman as-Sudais\nالرواية | Recitation/Rewaya: Murattal\nالسورة | Surah: المؤمنون | Al-Mu'minun\nالآيات | Ayahs: 1–118\nالنص العربي | Arabic text: Uthmani script\nالترجمة الإنجليزية | English translation: Saheeh International\n\nمصدر النص العربي والترجمة الإنجليزية وتوقيت الآيات والكلمات: Quran.Foundation Content API\nArabic Quran text, Saheeh International translation, ayah timing, and word timing source: Quran.Foundation Content API\n\nمصدر التلاوة | Audio recitation source: Quran.Foundation Content API\nReciter: Abdur-Rahman as-Sudais\nRecitation/Rewaya: Murattal\nالخلفية مقدمة من صاحب القناة | Background media provided by the channel owner\n\n#Quran #القرآن_الكريم #Al_Mu_minun #المؤمنون #Abdur_Rahman_as_Sudais #عبد_الرحمن_السديس\n#QuranRecitation #PeacefulQuran #BeautifulQuranRecitation #SurahAl_Mu_minun\n\n[quran-video-pair:sudais|23]",
-      "tags": [
-        "Al-Mu'minun",
-        "Surah Al-Mu'minun",
-        "Surat Al-Mu'minun",
-        "المؤمنون",
-        "سورة المؤمنون",
-        "Abdur-Rahman as-Sudais",
-        "عبد الرحمن السديس",
-        "as Sudais",
-        "Abdur Rahman",
-        "AbdurRahman asSudais",
-        "Quran",
-        "Quran recitation",
-        "Quran recitation for sleep",
-        "peaceful Quran recitation",
-        "beautiful Quran recitation",
-        "quran tilawat relaxing",
-        "relaxing Quran recitation",
-        "Holy Quran",
-        "القرآن الكريم",
-        "تلاوة القرآن",
-        "full surah",
-        "Quran with English subtitles"
-      ],
-      "hashtags": [
-        "#Quran",
-        "#القرآن_الكريم",
-        "#Al_Mu_minun",
-        "#المؤمنون"
-      ],
-      "thumbnail_text_arabic": "سورة المؤمنون | عبد الرحمن السديس",
-      "thumbnail_text_english": "Surah Al-Mu'minun | Abdur-Rahman as-Sudais",
-      "playlist_title": "Abdur-Rahman as-Sudais | عبد الرحمن السديس Quran Recitations",
-      "playlist_description": "Quran recitations by Abdur-Rahman as-Sudais | تلاوات القرآن الكريم بصوت عبد الرحمن السديس"
-    }
-  },
-  "last_success_at": "2026-12-05T08:22:04.501012+00:00",
+  "pending_post_upload": null,
+  "last_success_at": "2026-12-06T08:08:46.741349+00:00",
   "last_success": {
-    "surah": 72,
+    "surah": 23,
     "reciter": "3:murattal",
-    "video": "https://www.youtube.com/watch?v=z4lU1N5wCrU",
-    "background": "8f39d919f3024b859d9106dfb87e1e3d.png"
+    "video": "https://www.youtube.com/watch?v=-NLPlis7z7k",
+    "background": "muhammed-ocal-e5JaGRdwjoA-unsplash.jpg"
   },
   "recent_failures": []
 }
