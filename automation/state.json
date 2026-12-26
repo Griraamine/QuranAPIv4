@@ -208,11 +208,11 @@
     "sudais|91",
     "sudais|103",
     "sudais|26",
-    "sudais|19"
+    "sudais|19",
+    "sudais|114"
   ],
   "skipped_reciter_surahs": {},
   "surah_queue": [
-    114,
     93,
     9,
     65,
@@ -258,7 +258,6 @@
     104
   ],
   "background_queue": [
-    "2181713.jpg",
     "zoe-ikCCb-OQxsA-unsplash.jpg",
     "katerina-kerdi-TAfqq1B3-2s-unsplash.jpg",
     "yuanpang-wa-3lFNAyb3uzI-unsplash.jpg",
@@ -314,59 +313,13 @@
     "minshawi": "PLGR6DlKSv1rE",
     "rifai": "PLe-r7Q5Q1EWw"
   },
-  "pending_post_upload": {
-    "surah_id": 114,
-    "background_id": "2181713.jpg",
-    "video_id": "dTrvuvq2BFE",
-    "pair_key": "sudais|114",
-    "thumbnail_path": "/home/runner/work/QuranAPIv4/QuranAPIv4/renders/automation/thumbnail.jpg",
-    "reciter_key": "3:murattal",
-    "metadata": {
-      "title": "Surah An-Nas | Abdur-Rahman as-Sudais | Arabic & English Subtitles | سورة الناس عبد الرحمن السديس",
-      "description": "سورة الناس بصوت القارئ عبد الرحمن السديس\nالآيات 1–6\n\nSurah An-Nas, recited by Abdur-Rahman as-Sudais\nAyahs 1–6\n\nاستمع إلى تلاوة القرآن الكريم مع النص العربي المتزامن، معاني الكلمات باللغة الإنجليزية، وترجمة معاني القرآن باللغة الإنجليزية.\n\nListen to the Quran with synchronized Arabic text, word-by-word English meanings, and the Saheeh International translation of the meanings.\n\npeaceful Quran recitation with Arabic and English subtitles for reflection, focus, and calm listening.\nbeautiful Quran recitation / quran tilawat relaxing for daily listening, study, and sleep.\n\nاللهم اجعل القرآن ربيع قلوبنا ونور صدورنا وذهاب همومنا.\n\nالقارئ | Reciter: عبد الرحمن السديس | Abdur-Rahman as-Sudais\nالرواية | Recitation/Rewaya: Murattal\nالسورة | Surah: الناس | An-Nas\nالآيات | Ayahs: 1–6\nالنص العربي | Arabic text: Uthmani script\nالترجمة الإنجليزية | English translation: Saheeh International\n\nمصدر النص العربي والترجمة الإنجليزية وتوقيت الآيات والكلمات: Quran.Foundation Content API\nArabic Quran text, Saheeh International translation, ayah timing, and word timing source: Quran.Foundation Content API\n\nمصدر التلاوة | Audio recitation source: Quran.Foundation Content API\nReciter: Abdur-Rahman as-Sudais\nRecitation/Rewaya: Murattal\nالخلفية مقدمة من صاحب القناة | Background media provided by the channel owner\n\n#Quran #القرآن_الكريم #An_Nas #الناس #Abdur_Rahman_as_Sudais #عبد_الرحمن_السديس\n#QuranRecitation #PeacefulQuran #BeautifulQuranRecitation #SurahAn_Nas\n\n[quran-video-pair:sudais|114]",
-      "tags": [
-        "An-Nas",
-        "Surah An-Nas",
-        "Surat An-Nas",
-        "الناس",
-        "سورة الناس",
-        "Abdur-Rahman as-Sudais",
-        "عبد الرحمن السديس",
-        "Abdur Rahman",
-        "AbdurRahman asSudais",
-        "as Sudais",
-        "Quran",
-        "Quran recitation",
-        "Quran recitation for sleep",
-        "peaceful Quran recitation",
-        "beautiful Quran recitation",
-        "quran tilawat relaxing",
-        "relaxing Quran recitation",
-        "Holy Quran",
-        "القرآن الكريم",
-        "تلاوة القرآن",
-        "full surah",
-        "Quran with English subtitles",
-        "Quran English translation"
-      ],
-      "hashtags": [
-        "#Quran",
-        "#القرآن_الكريم",
-        "#An_Nas",
-        "#الناس"
-      ],
-      "thumbnail_text_arabic": "سورة الناس | عبد الرحمن السديس",
-      "thumbnail_text_english": "Surah An-Nas | Abdur-Rahman as-Sudais",
-      "playlist_title": "Abdur-Rahman as-Sudais | عبد الرحمن السديس Quran Recitations",
-      "playlist_description": "Quran recitations by Abdur-Rahman as-Sudais | تلاوات القرآن الكريم بصوت عبد الرحمن السديس"
-    }
-  },
-  "last_success_at": "2026-12-25T01:46:01.798517+00:00",
+  "pending_post_upload": null,
+  "last_success_at": "2026-12-26T01:40:05.724947+00:00",
   "last_success": {
-    "surah": 19,
+    "surah": 114,
     "reciter": "3:murattal",
-    "video": "https://www.youtube.com/watch?v=CCTWokZWigw",
-    "background": "kevin-laminto-h2VrZPWLhIU-unsplash.jpg"
+    "video": "https://www.youtube.com/watch?v=dTrvuvq2BFE",
+    "background": "2181713.jpg"
   },
   "recent_failures": []
 }
